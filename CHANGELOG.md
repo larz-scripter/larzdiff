@@ -1,8 +1,7 @@
 # Changelog
 
 ## 0.1.0
-First release. Pure Python, zero dependencies.
-- text_diff() unified diff + similarity() ratio (difflib).
-- diff(old, new) -> JSON Patch (RFC 6902) ops for dicts/lists/scalars, nested,
-  list grow/shrink/change, type changes, root replace.
-- apply(obj, ops) with add/remove/replace; apply(old, diff(old,new)) == new. 16 tests.
+First release. Pure Python (stdlib only), zero third-party dependencies.
+- diff(a, b): human-readable difference, dispatching by type.
+- diff_dict / diff_list / diff_text for keys, indices and lines.
+- are_equal helper. Great for test failure messages and debugging. 7 tests.
